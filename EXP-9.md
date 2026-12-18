@@ -31,8 +31,11 @@ h(n)=h_d (n)⋅w(n)
 5.	Plot response
 
 # MATLAB CODE :
+<img width="1372" height="1429" alt="image" src="https://github.com/user-attachments/assets/4c91e9a2-2632-4a96-92ff-8c492c5c80ae" />
+<img width="1237" height="1562" alt="image" src="https://github.com/user-attachments/assets/516eaca0-cd9c-4520-8f06-960f61aea3cb" />
 
 # OUTPUT GRAPH :
+<img width="1080" height="1394" alt="image" src="https://github.com/user-attachments/assets/9b896104-3eed-475e-ba9f-62c3d70a6574" />
 
 # RESULT :
 The FIR filter was designed using Hanning window.
